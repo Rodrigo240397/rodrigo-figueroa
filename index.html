@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currículum Vitae - Rodrigo Alonso Figueroa Pacheco</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #0b6aa8;
+      --text: #4b5563;
+      --title: #1f2937;
+      --muted: #7b8794;
+      --line: #d9e1e8;
+      --bg: #eef1f4;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 40px 20px;
+    }
+
+    .cv-container {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      background: var(--white);
+      padding: 48px;
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+    }
+
+    .header {
+      margin-bottom: 30px;
+    }
+
+    .name {
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+
+    .role {
+      font-size: 1.8rem;
+      font-weight: 400;
+      color: #64748b;
+      margin-bottom: 26px;
+    }
+
+    .contact-grid {
+      align-items: start;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      word-break: break-word;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .contact-item i {
+      color: var(--primary);
+      width: 16px;
+      font-size: 0.95rem;
+    }
+
+    .skill-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .skill-item i {
+      color: var(--primary);
+      font-size: 0.85rem;
+    }
+
+    .divider {
+      height: 1px;
+      background: var(--line);
+      margin: 34px 0;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 1.6fr 0.8fr;
+      gap: 56px;
+    }
+
+    .section {
+      margin-bottom: 38px;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      color: var(--primary);
+      font-weight: 800;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+      letter-spacing: 0.4px;
+    }
+
+    .profile-text {
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    .education-item,
+    .experience-item,
+    .course-item {
+      margin-bottom: 28px;
+    }
+
+    .education-title,
+    .job-title,
+    .course-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--title);
+      line-height: 1.4;
+    }
+
+    .education-school,
+    .job-company,
+    .course-provider {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .education-date,
+    .job-date {
+      color: var(--primary);
+      font-weight: 500;
+      font-size: 0.95rem;
+      margin-top: 4px;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: flex-start;
+      margin-bottom: 4px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-top: 10px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .skills-group {
+      margin-bottom: 28px;
+    }
+
+    .skills-group-title {
+      font-weight: 700;
+      color: var(--title);
+      margin-bottom: 12px;
+      font-size: 1rem;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 24px;
+    }
+
+    .skill-item {
+      color: #6b7280;
+      font-size: 0.98rem;
+    }
+
+    .course-hours {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      .content {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 0;
+        background: #ffffff;
+      }
+
+      .cv-container {
+        padding: 28px;
+        box-shadow: none;
+      }
+
+      .name {
+        font-size: 2.2rem;
+      }
+
+      .role {
+        font-size: 1.3rem;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .job-header {
+        flex-direction: column;
+        gap: 4px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="cv-container">
+
+    <header class="header">
+      <h1 class="name">Rodrigo Alonso Figueroa Pacheco</h1>
+      <p class="role">Backend Software Developer</p>
+
+      <div class="contact-grid">
+
+        <div class="contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Madrid, España</span>
+        </div>
+
+        <div class="contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <span>+34 667 589 431</span>
+        </div>
+
+        <div class="contact-item">
+          <i class="fa-brands fa-github"></i>
+          <span>github.com/Rodrigo240397</span>
+        </div>
+
+        <div class="contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <span>rodrigo.figueroa.pacheco@gmail.com</span>
+        </div>
+
+        <div class="contact-item">
+          <i class="fa-solid fa-globe"></i>
+          <span>rodrigo-figueroa-pacheco.netlify.app</span>
+        </div>
+      </div>
+
+    </header>
+
+    <div class="divider"></div>
+
+    <section class="content">
+
+      <div>
+
+        <section class="section">
+          <h2 class="section-title">Perfil Profesional</h2>
+          <p class="profile-text">
+            Desarrollador Backend con experiencia en el desarrollo de aplicaciones web y APIs REST utilizando Spring Boot, Laravel y bases de datos. Tengo una sólida formación en ingeniería informática y big data, lo que me permite abordar proyectos desde la arquitectura backend hasta el procesamiento y explotación de datos.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2 class="section-title">Educación</h2>
+
+          <article class="education-item">
+            <h3 class="education-title">Grado en Ingeniería Informática</h3>
+            <p class="education-school">Universidad Politécnica de Madrid</p>
+            <p class="education-date">2014 – 2020</p>
+          </article>
+
+          <article class="education-item">
+            <h3 class="education-title">Máster en Big Data Management, Technologies and Analytics</h3>
+            <p class="education-school">Universidad Politécnica de Catalunya</p>
+            <p class="education-date">2020 – 2021</p>
+          </article>
+        </section>
+
+        <section class="section">
+          <h2 class="section-title">Experiencia Profesional</h2>
+
+          <article class="experience-item">
+            <div class="job-header">
+              <div>
+                <h3 class="job-title"> Backend Developer</h3>
+                <p class="job-company">R&C HOLDING SRL</p>
+              </div>
+              <p class="job-date">Ago 2022 – Oct 2025</p>
+            </div>
+
+            <ul>
+              <li>Desarrollo de APIs REST aplicando buenas prácticas y patrones de diseño.</li>
+              <li>Despliegue de aplicaciones y soporte de infraestructura.</li>
+              <li>Optimización de consultas SQL, diseño de modelos de datos ynormalización de tablas.</li>
+              <li>Uso de Git para el control de versiones, además de trabajo colaborativoenentornos ágiles.</li>
+              <li>Automatización de pipelines con Python e IA para análisis de información.</li>
+            </ul>
+          </article>
+        </section>
+      </div>
+
+      <aside>
+
+        <section class="section">
+          <h2 class="section-title">Habilidades</h2>
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">Idiomas</h3>
+            <div class="skills-grid">
+              <span class="skill-item"><i class="fa-solid fa-language"></i>English (B2)</span>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">Backend</h3>
+            <div class="skills-grid">
+              <span class="skill-item"><i class="fa-brands fa-java"></i>Spring Boot</span>
+              <span class="skill-item"><i class="fa-brands fa-laravel"></i>Laravel</span>
+              <span class="skill-item"><i class="fa-brands fa-python"></i>Python</span>
+              <span class="skill-item"><i class="fa-solid fa-database"></i>MySQL</span>
+              <span class="skill-item"><i class="fa-solid fa-database"></i>MongoDB</span>
+              <span class="skill-item"><i class="fa-brands fa-docker"></i>Docker</span>
+              <span class="skill-item"><i class="fa-brands fa-java"></i>Spark</span>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">Frontend</h3>
+            <div class="skills-grid">
+              <span class="skill-item"><i class="fa-brands fa-css3-alt"></i>Tailwind</span>
+              <span class="skill-item"><i class="fa-brands fa-react"></i>React</span>
+              <span class="skill-item"><i class="fa-solid fa-file-code"></i>TypeScript</span>
+              <span class="skill-item"><i class="fa-brands fa-html5"></i>HTML/CSS</span>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">Herramientas</h3>
+            <div class="skills-grid">
+              <span class="skill-item"><i class="fa-solid fa-table"></i>Excel</span>
+              <span class="skill-item"><i class="fa-solid fa-chart-bar"></i>Power BI</span>
+              <span class="skill-item"><i class="fa-brands fa-git-alt"></i>Git</span>
+              <span class="skill-item"><i class="fa-solid fa-tasks"></i>Jira</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2 class="section-title">Cursos</h2>
+
+          <article class="course-item">
+            <h3 class="course-title">DESARROLLO DE APLICACIONES CON TECNOLOGÍAS WEB (IFCD0210)</h3>
+            <p class="course-provider">Centro Lista</p>
+            <p class="course-hours">590 hrs</p>
+          </article>
+        </section>
+
+      </aside>
+    </section>
+  </main>
+
+</body>
+
+</html>
